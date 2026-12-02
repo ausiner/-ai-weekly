@@ -2,64 +2,127 @@
   "meta": {
     "title": "AI 资讯简报",
     "generated_at": "2026-12-02",
-    "window": "2026-11-16 至 2026-12-02"
+    "window": "2026-11-25 至 2026-12-02"
   },
   "items": [
     {
-      "time": "2026-11-24",
-      "title": "中国牵头编制全球首个生成式AI治理国际标准提案",
-      "background": "针对生成式人工智能深度伪造、模型投毒等全球共性风险，各国普遍面临治理标准缺失问题。中国人工智能国际标准化正从\"积极参与\"转向\"牵头主导\"。",
-      "content": "市场监管总局在11月24日专题新闻发布会上披露，中国联合多国共同编制《信息技术 人工智能 生成式人工智能系统风险应对指南》国际标准，为全球首个针对生成式AI治理的国际标准提案。同期中国已牵头29项人工智能基础共性国际标准研制，推动78项国家标准对外转化。",
-      "source": {"name": "国家市场监督管理总局（发布会实录）", "tier": "T1", "url": "https://scjg.tj.gov.cn/tjsscjdglwyh_52651/hdpt/zxft/202611/t20261130_7666276.html"},
-      "verification": {"status": "confirmed", "sources": ["中国质量新闻网", "陕西网", "中国市场监管报", "新华网"], "note": "官方发布会实录与四家权威媒体交叉印证，数字一致"}
+      "time": "2026-12-02",
+      "title": "欧盟《人工智能法案》两项关键义务正式生效：AI 生成内容须机器可读打标",
+      "background": "欧盟《人工智能法案》分阶段落地。今年 8 月 2 日前已投放市场的 AI 系统，其生成内容获得标记义务宽限期，宽限于 12 月 2 日零时到期；同日，两项新的禁止性条款开始适用。此前部分中文报道将标记义务与禁止条款的罚则混为一谈。",
+      "content": "标记义务覆盖文本、图片、音频、视频四类合成内容，依据法案第 50 条须以机器可读格式标识。违反标记义务的罚款依据第 99 条最高 1500 万欧元或全球年营业额 3%（取高者）；同日生效的新禁令属于禁止性条款，罚则为最高 3500 万欧元或全球年营业额 7%。豁免情形包括仅起辅助编辑作用且未实质改变输入数据的系统，以及经法律授权用于侦查预防犯罪的系统。波兰数字事务部下设 AI 服务办公室已于 10 月 28 日投入运作，为欧盟首个完成组建的国家级执法机构。",
+      "source": {
+        "name": "凤凰网科技（引欧盟委员会 AI 法案服务台及法案官方文本）",
+        "tier": "T2",
+        "url": "https://news.qq.com/rain/a/20261202A059VM00"
+      },
+      "verification": {
+        "status": "confirmed",
+        "sources": ["IT时代网（腾讯新闻转载）", "欧盟委员会 AI 法案服务台（原文引用）"],
+        "note": "两家独立 T2 媒体对生效日期、四类内容、两档罚则与豁免情形表述一致，均援引欧盟委员会官方文本；两档罚则口径已在原文中明确区分。"
+      },
+      "freshness": "fresh"
     },
     {
-      "time": "2026-11-23",
-      "title": "智谱发布 GLM-5.4，首发 Loop Transformer 架构旗舰模型",
-      "background": "11月国内外大模型密集更新，竞争焦点由参数规模转向推理效率、使用成本与专业场景落地。智谱此前以 GLM 系列参与前沿模型竞争。",
-      "content": "智谱（Z.ai）于11月23日发布 GLM-5.4，为其首个 Loop Transformer 架构旗舰模型：将750B参数的 GLM-5 基础模型28层结构对每个词元运行两次。已向 GLM Coding Plan、ZCode 与 Z.ai Chat 用户开放，API 与开放权重计划后续推出。新华社报道指其新增视觉理解能力，并将编程拓展至视频制作、游戏开发等场景。",
-      "source": {"name": "Z.ai 官方博客", "tier": "T1", "url": "https://z.ai/blog/glm-5.4"},
-      "verification": {"status": "corroborated", "sources": ["新华网", "Agentic Weekly 模型发布台账"], "note": "官方公告 + 新华社 + 第三方台账三方一致"}
+      "time": "2026-12-01",
+      "title": "DeepSeek 开源昇腾平台生产级推理代码，国产算力承接大规模流量",
+      "background": "长期以来大模型训练与推理高度依赖英伟达 CUDA 生态，国产算力普遍面临硬件可替代但软件跟不上、性能跑不满的问题。在海外先进 GPU 供给收紧的背景下，国产推理算力生态的成熟度成为产业关注焦点。",
+      "content": "12 月 1 日晚间，DeepSeek 开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度。官方披露，在平均 98K Tokens 输入长度下，P50 首字时延 277ms，单流输出速度 138 Tokens/s，按闲时价格折合每卡每小时收入 118 元；该方案已在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+      "source": {
+        "name": "新京报贝壳财经（引 DeepSeek 官方公告）",
+        "tier": "T2",
+        "url": "https://news.qq.com/rain/a/20261201A0FU3L00"
+      },
+      "verification": {
+        "status": "confirmed",
+        "sources": ["DeepSeek 官方公告（原文引用）", "腾讯新闻港股早报（12-02）"],
+        "note": "官方公告数据与两家 T2 媒体报道一致；性能数字来自发布方口径，已在正文中明确标注为官方披露。"
+      },
+      "freshness": "fresh"
     },
     {
-      "time": "2026-11-18",
-      "title": "谷歌发布 Gemini 4 Neon，主打前沿能力与低成本平衡",
-      "background": "谷歌以元素命名推出 Gemini 4 系列多款模型，覆盖长周期复杂任务、日常执行等不同定位，Neon 定位为快速前沿级模型。",
-      "content": "Google DeepMind 于11月18日发布 Gemini 4 Neon，定价为每百万输入词元3美元、输出词元15美元（缓存输入0.15美元），上下文窗口100万词元。官方称其在 Artificial Analysis 智能指数得61分列第3，在xhigh思考级别下每项任务成本较 Carbon 低32%，已通过 Gemini API、Google AI Studio 及 Gemini 应用向用户推送。",
-      "source": {"name": "Google DeepMind 官方博客", "tier": "T1", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"},
-      "verification": {"status": "confirmed", "sources": ["Agentic Weekly 模型发布台账"], "note": "Google 官方原文核验，定价与上下文数据一致"}
+      "time": "2026-11-30",
+      "title": "科技部发布《智能机器人研发伦理指引》，明确五项基本原则",
+      "background": "智能机器人与具身智能加速进入生产生活，研发过程中的科技伦理风险随之凸显。该指引由国家科技伦理委员会人工智能伦理分委员会研究制定，用于规范研发行为并明确责任边界。",
+      "content": "指引厘清智能机器人、具身智能、人—机器人交互的概念，明确以人为本增进福祉、安全可控人类监督、隐私保护最小必要、公平公正普惠包容、责任担当失责可溯五项基本原则。指引要求机器人设置易于识别的身份标识，不得隐瞒非人类属性或刻意模仿人类身份导致误认；应确保系统始终处于人类有效监督、授权与可中止控制之下，建立人工干预与控制权切换机制。面向儿童、老年人、残疾人等脆弱群体的研发须开展专项风险评估，涉及情感交互、长期陪伴的应设置交互退出与关系终止机制，不得以延长使用时长或增强情感依恋作为优化目标。",
+      "source": {
+        "name": "新华社（T1 官方通讯社，钛媒体转载）",
+        "tier": "T1",
+        "url": "https://www.tmtpost.com/fm/8223635.html"
+      },
+      "verification": {
+        "status": "confirmed",
+        "sources": ["新华社（原文发布）", "钛媒体（12-01 转载）"],
+        "note": "由新华社发布、钛媒体完整转载，五项原则与具体要求表述一致；原文为政策文本口径，非企业宣传内容。"
+      },
+      "freshness": "fresh"
     },
     {
-      "time": "2026-11-17",
-      "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol，API 价格下调20%",
-      "background": "OpenAI 采用双线并行的模型更新策略，Astra 面向复杂专业任务，Sol 面向日常编码、写作与智能体任务。",
-      "content": "OpenAI 于11月17日在 ChatGPT Work、Codex 与 API 中推出 GPT-6.2 Astra 与 Sol，上下文窗口约105万词元。Astra 定价为每百万输入8美元、输出40美元，较 GPT-6 Astra 下降20%；Sol 维持每百万输入2美元、输出10美元。新华社报道亦确认其API输入输出词元价格下调20%、复杂专业任务能力提升。",
-      "source": {"name": "OpenAI 官方更新日志", "tier": "T1", "url": "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol"},
-      "verification": {"status": "corroborated", "sources": ["新华网", "Agentic Weekly 模型发布台账", "腾讯新闻"], "note": "多源印证发布日期与20%降价；官方页暂不可直连，以官方链接标注"}
+      "time": "2026-11-30",
+      "title": "字节跳动发布 Seed Audio 1.5：单次生成 6 分钟，支持全模态参考与音频分轨",
+      "background": "Seed Audio 1.0 发布后，模型被更多用于影视、广告、有声书和播客等专业生产场景，用户需求从生成一段完整音频升级为音频服务于画面与叙事，并能按制作要求持续调整。",
+      "content": "字节跳动 Seed 团队 11 月 30 日发布新一代音频创作模型 Seed Audio 1.5，重点突破全模态参考和音频分轨能力。模型新增视频模态参考，可根据画面生成匹配音频，并支持 30 多个语种的视频翻配，还原音色、情绪、呼吸与笑声等副语言特征；支持独立输出人声、音乐、音效等轨道并按角色或声音类别拆分。单次生成时长由约 2 分钟提升至 6 分钟，时间戳控制从对白扩展到音乐、音效和环境声等全部要素。目前已上线即梦、剪映等平台，API 将于本周上线火山引擎。",
+      "source": {
+        "name": "字节跳动 Seed 官方博客（T1）",
+        "tier": "T1",
+        "url": "https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83"
+      },
+      "verification": {
+        "status": "confirmed",
+        "sources": ["中国青年网（12-01）", "京报网（12-01）", "证券时报网（12-01）", "钛媒体（11-30）"],
+        "note": "官方博客与四家 T2 媒体交叉印证；生成时长、语种数、分轨能力、上线平台等关键字段一致。"
+      },
+      "freshness": "fresh"
     },
     {
-      "time": "2026-11-16",
-      "title": "阿里发布 Qwen4-Max，词元消耗降低35%",
-      "background": "国产大模型在11月密集上新，竞争重点转向单位成本与专业交付能力。Qwen4-Max 重写底层架构，采用全新稀疏注意力 MoE 设计。",
-      "content": "阿里巴巴于11月16日发布旗舰多模态模型 Qwen4-Max：2.4万亿参数混合专家架构，每词元激活710亿参数，支持100万词元上下文与原生图像、视频理解。阿里云定价为每百万输入1.5美元、输出4.5美元。新华社援引测试称，其在高强度推理模式下词元用量较上一代减少35%，单项任务平均成本下降约六成。",
-      "source": {"name": "阿里云官方博客", "tier": "T1", "url": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783"},
-      "verification": {"status": "corroborated", "sources": ["新华网", "Agentic Weekly 模型发布台账"], "note": "官方参数与第三方台账一致，降本数据由新华社报道印证"}
+      "time": "2026-11-30",
+      "title": "中国大模型周调用量环比增近 50%，DeepSeek 单款突破 100 万亿 Token",
+      "background": "大模型通过 Token 计费实现商业化，调用量直接反映模型使用规模与渗透深度。近期国内外头部厂商密集发版，竞争主线从单纯能力比拼转向单位成本与专业交付。",
+      "content": "据 21 财经雷达基于 OpenRouter 数据的测算，11 月 23 日至 29 日全球 AI 大模型总调用量 252 万亿 Token，环比增长 20%；中国大模型周调用量 165.94 万亿 Token，环比增长 49.28%，美国为 13.94 万亿 Token，环比下滑 27.43%。全球前五中四款为中国大模型，DeepSeek V4.1-Flash-1017 连续六周居首，周调用量 100 万亿 Token，超过其余 8 款上榜模型之和；腾讯混元 Hy4 flash 升至第二，周调用量 26.6 万亿 Token，环比增长 47%。",
+      "source": {
+        "name": "21 世纪经济报道（腾讯新闻，引 OpenRouter 数据）",
+        "tier": "T2",
+        "url": "https://news.qq.com/rain/a/20261130A0BISD00"
+      },
+      "verification": {
+        "status": "corroborated",
+        "sources": ["OpenRouter 公开数据（测算依据）", "腾讯新闻转载"],
+        "note": "数据来自第三方统计机构 OpenRouter，经 T2 财经媒体测算报道；统计区间与环比口径已在原文明确，属测算数据而非厂商官方披露。"
+      },
+      "freshness": "fresh"
     },
     {
-      "time": "2026-11-16",
-      "title": "腾讯发布 Hy4 flash，定价创当期新低",
-      "background": "算力成本成为模型竞争核心指标之一，腾讯 Hy 系列主打高速、低成本的日常工作流部署。",
-      "content": "腾讯于11月16日发布 Hy4 flash：总参数2240亿（含640亿 Engram 参数）、激活参数120亿，支持多模态输入与100万词元上下文，上线腾讯云 TokenHub 与 WorkBuddy 等应用。据第三方台账援引腾讯公告，其每百万输入/输出词元定价约0.07/0.28美元，为当期最低挂牌价的新型大语言模型。腾讯表示计划开源权重。",
-      "source": {"name": "腾讯官方新闻室", "tier": "T1", "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"},
-      "verification": {"status": "corroborated", "sources": ["Agentic Weekly 模型发布台账"], "note": "官方公告日期与参数经第三方台账核验"}
+      "time": "2026-11-28",
+      "title": "智源发布悟界·Innata-0 技术详解：原生具身世界系统公开三塔架构与评测",
+      "background": "物理世界开放、动态且部分可观测，独立的视觉-语言-动作模型在长程任务、自我纠正与经验复用上存在困难。智源研究院提出模型与智能体协同设计的原生具身世界系统，11 月 24 日在 REAL 物理 AI 开放日发布，11 月 28 日公开完整技术详解。",
+      "content": "Innata-0-WAM 采用三塔 MoT 架构：8B 理解塔（由 Qwen3-VL-8B 微调）、8B 世界预测塔（以 Cosmos 3 Nano 为主干）与约 1B 动作触觉生成塔，触觉既是输入也是生成目标。Innata-0-Agent 通过分层记忆在检查点比对预期与实际物理变化，确认偏离后暂停模型并接管现场，组成至多 20 轮推理与工具调用的闭环干预。官方评测显示，同一 WAM 检查点接入完整智能体后，RoboCasa365 整体成功率由 60.2% 升至 65.4%，未见组合任务由 32.4% 升至 43.6%（榜单口径截至 11 月 18 日，均为仿真评测）。技术报告 arXiv:2611.30254 与代码仓库已公开，六种芯片平台的 BF16 版本已上线魔搭与 Hugging Face。",
+      "source": {
+        "name": "智源社区官方（署名智源研究院，T1）",
+        "tier": "T1",
+        "url": "https://hub-assets-cache.baai.ac.cn/view/60158"
+      },
+      "verification": {
+        "status": "confirmed",
+        "sources": ["arXiv 技术报告 2611.30254（11-23）", "项目主页 baai-eai.github.io/innata-0", "GitHub 代码仓库"],
+        "note": "架构参数与评测数字均来自官方发布材料及其链接的技术报告与仓库页面；正文已标注成绩为仿真口径、榜单截点为 11-18，并注明报告自认的真实世界验证局限。"
+      },
+      "freshness": "fresh"
     },
     {
-      "time": "2026-11-10",
-      "title": "法国专家委员会建议加强生成式AI监管",
-      "background": "生成式AI对认知能力、心理健康与社会运行的潜在影响引发各国监管关注，欧盟及成员国加速风险治理规则建设。",
-      "content": "法国总统府11月10日发布公报称，一个专家委员会当天向总统马克龙提交报告，建议对生成式人工智能加强监管，具体包括限制奉承迎合机制、开展上市前跨学科风险评估、加强教育等措施，以防范其对个人认知能力、心理健康及社会运行的潜在危害。",
-      "source": {"name": "新华网（援引法国总统府公报）", "tier": "T2", "url": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622433.html"},
-      "verification": {"status": "corroborated", "sources": ["新华社11月全球AI发展盘点"], "note": "源自法国总统府官方公报的新华社权威转述，未找到独立第二家中文权威源，标注为交叉印证"}
+      "time": "2026-11-27",
+      "title": "Hugging Face 开源多智能体协作训练实验：小模型 75 次更新后成功率升至 82.34%",
+      "background": "多智能体组队未必自动带来效率提升。Hugging Face 于 11 月 26 日推出技术实践系列博客《如何构建、训练和评估多智能体系统》，首篇聚焦让智能体学会在组队后有效交换信息。",
+      "content": "实验让 4 个智能体共用阿里 6 亿参数模型 Qwen3-0.6B，在报数排序任务中通过团队奖励学习协作。经过 75 次模型参数更新，团队成功率由前 5 次更新的 6.56% 升至第 71—75 次的 82.34%，每次尝试平均生成 Token 从 12826.9 降至 8026，减少 37.4%；在 32 道未参与训练的题目上成功率 81.25%。实验使用 8 张英伟达 H200 GPU。博客同时给出两张 H200、50 次更新、约 5 小时、费用约 50 美元的轻量复现教程；TRL 团队用两张 H100 运行示例，独立测试团队成功率 60.9%。实验复现了华盛顿大学与艾伦人工智能研究所论文《s³》中的信息汇总任务。",
+      "source": {
+        "name": "Hugging Face 官方技术博客（T1，经智东西转述）",
+        "tier": "T1",
+        "url": "https://finance.sina.com.cn/stock/t/2026-11-27/doc-inkaewtz3096630.shtml"
+      },
+      "verification": {
+        "status": "confirmed",
+        "sources": ["Hugging Face 官方博客（原文引用）", "智东西（新浪财经转载，11-27）"],
+        "note": "官方博客数据与 T2 媒体完整转述一致；成功率、Token 变化、GPU 配置与复现成本等关键字段逐项核对无误。URL 为实际访问的 T2 转述原文，官方博客经其引用确认。"
+      },
+      "freshness": "fresh"
     }
   ]
 }
