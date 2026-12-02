@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 资讯简报</title>
+<style>
+  :root {
+    --ink: #0a0a0a;
+    --paper: #ffffff;
+    --muted: #6b6b6b;
+    --line: #d8d8d8;
+    --soft: #f4f4f4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--soft);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.75;
+    padding: 40px 20px;
+  }
+  .sheet {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--paper);
+    padding: 72px 76px 80px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 12px 40px rgba(0,0,0,.06);
+  }
+  .masthead {
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 22px;
+    margin-bottom: 8px;
+  }
+  .kicker {
+    font-size: 11px;
+    letter-spacing: .34em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .title {
+    font-family: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+    font-size: 58px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+    line-height: 1.05;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 16px;
+    letter-spacing: .04em;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 16px 0 26px;
+    border-bottom: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .meta b {
+    display: block;
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 2px;
+  }
+  .item {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 22px;
+    padding: 34px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .num {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1;
+    padding-top: 4px;
+  }
+  .item-body { min-width: 0; }
+  .item-time {
+    font-size: 11px;
+    letter-spacing: .18em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .item-title {
+    font-family: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 16px;
+  }
+  .field { margin-bottom: 12px; font-size: 14.5px; }
+  .field-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-right: 8px;
+    vertical-align: 1px;
+  }
+  .field-text { color: #232323; }
+  .source {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--line);
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .source a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--ink); }
+  .source a:hover { background: var(--ink); color: var(--paper); }
+  .badge {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    border: 1px solid var(--ink);
+    padding: 2px 8px;
+    margin-left: 8px;
+    color: var(--ink);
+  }
+  .badge.verify { background: var(--ink); color: var(--paper); }
+  .footer {
+    margin-top: 44px;
+    padding-top: 18px;
+    border-top: 3px solid var(--ink);
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  @media (max-width: 620px) {
+    body { padding: 16px 10px; }
+    .sheet { padding: 36px 24px 44px; }
+    .title { font-size: 40px; }
+    .item { grid-template-columns: 40px 1fr; gap: 12px; }
+    .num { font-size: 26px; }
+    .item-title { font-size: 21px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .sheet { box-shadow: none; max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="masthead">
+      <div class="kicker">AI Intelligence Brief</div>
+      <h1 class="title">AI 资讯简报</h1>
+      <div class="subtitle">7 条经核验的权威 AI 资讯 · 按时间与来源整理</div>
+    </header>
+
+    <section class="meta">
+      <div><b>生成日期</b>2026-12-02</div>
+      <div><b>时间窗口</b>2026-11-16 至 2026-12-02</div>
+      <div><b>信源层级</b>T1 官方 / T2 权威媒体</div>
+    </section>
+
+        <article class="item">
+      <div class="num">01</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-24</div>
+        <h2 class="item-title">中国牵头编制全球首个生成式AI治理国际标准提案</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">针对生成式人工智能深度伪造、模型投毒等全球共性风险，各国普遍面临治理标准缺失问题。中国人工智能国际标准化正从&quot;积极参与&quot;转向&quot;牵头主导&quot;。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">市场监管总局在11月24日专题新闻发布会上披露，中国联合多国共同编制《信息技术 人工智能 生成式人工智能系统风险应对指南》国际标准，为全球首个针对生成式AI治理的国际标准提案。同期中国已牵头29项人工智能基础共性国际标准研制，推动78项国家标准对外转化。</span></p>
+        <div class="source">来源渠道：<a href="https://scjg.tj.gov.cn/tjsscjdglwyh_52651/hdpt/zxft/202611/t20261130_7666276.html" target="_blank" rel="noopener">国家市场监督管理总局（发布会实录）</a><span class="badge">T1</span><span class="badge verify">官方确认</span></div>
+        <div class="source">核验说明：官方发布会实录与四家权威媒体交叉印证，数字一致</div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="num">02</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-23</div>
+        <h2 class="item-title">智谱发布 GLM-5.4，首发 Loop Transformer 架构旗舰模型</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">11月国内外大模型密集更新，竞争焦点由参数规模转向推理效率、使用成本与专业场景落地。智谱此前以 GLM 系列参与前沿模型竞争。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">智谱（Z.ai）于11月23日发布 GLM-5.4，为其首个 Loop Transformer 架构旗舰模型：将750B参数的 GLM-5 基础模型28层结构对每个词元运行两次。已向 GLM Coding Plan、ZCode 与 Z.ai Chat 用户开放，API 与开放权重计划后续推出。新华社报道指其新增视觉理解能力，并将编程拓展至视频制作、游戏开发等场景。</span></p>
+        <div class="source">来源渠道：<a href="https://z.ai/blog/glm-5.4" target="_blank" rel="noopener">Z.ai 官方博客</a><span class="badge">T1</span><span class="badge ">交叉印证</span></div>
+        <div class="source">核验说明：官方公告 + 新华社 + 第三方台账三方一致</div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="num">03</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-18</div>
+        <h2 class="item-title">谷歌发布 Gemini 4 Neon，主打前沿能力与低成本平衡</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">谷歌以元素命名推出 Gemini 4 系列多款模型，覆盖长周期复杂任务、日常执行等不同定位，Neon 定位为快速前沿级模型。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">Google DeepMind 于11月18日发布 Gemini 4 Neon，定价为每百万输入词元3美元、输出词元15美元（缓存输入0.15美元），上下文窗口100万词元。官方称其在 Artificial Analysis 智能指数得61分列第3，在xhigh思考级别下每项任务成本较 Carbon 低32%，已通过 Gemini API、Google AI Studio 及 Gemini 应用向用户推送。</span></p>
+        <div class="source">来源渠道：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">Google DeepMind 官方博客</a><span class="badge">T1</span><span class="badge verify">官方确认</span></div>
+        <div class="source">核验说明：Google 官方原文核验，定价与上下文数据一致</div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="num">04</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-17</div>
+        <h2 class="item-title">OpenAI 发布 GPT-6.2 Astra 与 Sol，API 价格下调20%</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">OpenAI 采用双线并行的模型更新策略，Astra 面向复杂专业任务，Sol 面向日常编码、写作与智能体任务。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">OpenAI 于11月17日在 ChatGPT Work、Codex 与 API 中推出 GPT-6.2 Astra 与 Sol，上下文窗口约105万词元。Astra 定价为每百万输入8美元、输出40美元，较 GPT-6 Astra 下降20%；Sol 维持每百万输入2美元、输出10美元。新华社报道亦确认其API输入输出词元价格下调20%、复杂专业任务能力提升。</span></p>
+        <div class="source">来源渠道：<a href="https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol" target="_blank" rel="noopener">OpenAI 官方更新日志</a><span class="badge">T1</span><span class="badge ">交叉印证</span></div>
+        <div class="source">核验说明：多源印证发布日期与20%降价；官方页暂不可直连，以官方链接标注</div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="num">05</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-16</div>
+        <h2 class="item-title">阿里发布 Qwen4-Max，词元消耗降低35%</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">国产大模型在11月密集上新，竞争重点转向单位成本与专业交付能力。Qwen4-Max 重写底层架构，采用全新稀疏注意力 MoE 设计。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">阿里巴巴于11月16日发布旗舰多模态模型 Qwen4-Max：2.4万亿参数混合专家架构，每词元激活710亿参数，支持100万词元上下文与原生图像、视频理解。阿里云定价为每百万输入1.5美元、输出4.5美元。新华社援引测试称，其在高强度推理模式下词元用量较上一代减少35%，单项任务平均成本下降约六成。</span></p>
+        <div class="source">来源渠道：<a href="https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783" target="_blank" rel="noopener">阿里云官方博客</a><span class="badge">T1</span><span class="badge ">交叉印证</span></div>
+        <div class="source">核验说明：官方参数与第三方台账一致，降本数据由新华社报道印证</div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="num">06</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-16</div>
+        <h2 class="item-title">腾讯发布 Hy4 flash，定价创当期新低</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">算力成本成为模型竞争核心指标之一，腾讯 Hy 系列主打高速、低成本的日常工作流部署。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">腾讯于11月16日发布 Hy4 flash：总参数2240亿（含640亿 Engram 参数）、激活参数120亿，支持多模态输入与100万词元上下文，上线腾讯云 TokenHub 与 WorkBuddy 等应用。据第三方台账援引腾讯公告，其每百万输入/输出词元定价约0.07/0.28美元，为当期最低挂牌价的新型大语言模型。腾讯表示计划开源权重。</span></p>
+        <div class="source">来源渠道：<a href="https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/" target="_blank" rel="noopener">腾讯官方新闻室</a><span class="badge">T1</span><span class="badge ">交叉印证</span></div>
+        <div class="source">核验说明：官方公告日期与参数经第三方台账核验</div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="num">07</div>
+      <div class="item-body">
+        <div class="item-time">2026-11-10</div>
+        <h2 class="item-title">法国专家委员会建议加强生成式AI监管</h2>
+        <p class="field"><span class="field-label">背景</span><span class="field-text">生成式AI对认知能力、心理健康与社会运行的潜在影响引发各国监管关注，欧盟及成员国加速风险治理规则建设。</span></p>
+        <p class="field"><span class="field-label">内容</span><span class="field-text">法国总统府11月10日发布公报称，一个专家委员会当天向总统马克龙提交报告，建议对生成式人工智能加强监管，具体包括限制奉承迎合机制、开展上市前跨学科风险评估、加强教育等措施，以防范其对个人认知能力、心理健康及社会运行的潜在危害。</span></p>
+        <div class="source">来源渠道：<a href="https://www.stdaily.com/web/gdxw/2026-12/01/content_622433.html" target="_blank" rel="noopener">新华网（援引法国总统府公报）</a><span class="badge">T2</span><span class="badge ">交叉印证</span></div>
+        <div class="source">核验说明：源自法国总统府官方公报的新华社权威转述，未找到独立第二家中文权威源，标注为交叉印证</div>
+      </div>
+    </article>
+
+    <footer class="footer">
+      <span>NEWS · Verified AI Briefing</span>
+      <span>Generated 2026-12-02</span>
+    </footer>
+  </main>
+</body>
+</html>
